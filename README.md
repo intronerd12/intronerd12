@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,45:1e3a8a,100:06b6d4&text=Melvin%20Catuera&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Information%20Technology%20Student%20%7C%20Aspiring%20Software%20Engineer&descAlignY=58&animation=fadeIn" width="100%" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,45:1e3a8a,100:06b6d4&text=Axel%20Bumatay&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Information%20Technology%20Student%20%7C%20Aspiring%20Software%20Engineer&descAlignY=58&animation=fadeIn" width="100%" alt="header" />
 </div>
 
 <h3 align="center">Professional profile focused on software development, systems thinking, and continuous learning.</h3>
@@ -15,7 +15,7 @@
 ## About Me
 
 ```yaml
-name: Melvin Catuera
+name: Axel Bumatay
 role: IT Student
 focus: Backend Development, Full-Stack Projects, and System Design Fundamentals
 currently_learning:
